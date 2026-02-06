@@ -7,7 +7,7 @@ const projects = [
     id: 1,
     title: "Adventure Quest Game",
     description: "Architected a C++ adventure game leveraging SFML for GUI rendering and OOP for game logic. Utilized inheritance to create a hierarchical entity system (Players, NPCs, Enemies) and managed game states using an extensible state machine.",
-    image: "public/aq.png",
+    image: "/public/aq.png",
     tags: ["C++", "SFML", "OOP", "Game Development"],
     link: "https://github.com/Suleman-Arshad/Adventure-Quest-Game"
   },
@@ -15,7 +15,7 @@ const projects = [
     id: 2,
     title: "Atari Breakout Arcade Game",
     description: "Engineered a hardware-level Atari Breakout arcade game using x86 Assembly Language. Interfaced directly with VGA Video Memory to render real-time graphics and implemented custom interrupt handlers for responsive keyboard input.",
-    image: "public/ab.png",
+    image: "/public/ab.png",
     tags: ["x86 Assembly", "VGA Programming", "Hardware", "Low-Level"],
     link: "https://github.com/Suleman-Arshad/Attari-Breakout-Arcade-Game-NASM-16-bit-COAL"
   },
@@ -23,7 +23,7 @@ const projects = [
     id: 3,
     title: "Mafia Wars Game",
     description: "Developed a file-based game using C++ and OOP principles. Implemented modular components for game entities and mechanics with persistent data storage in text files.",
-    image: "public/mw.png",
+    image: "/public/mw.png",
     tags: ["C++", "OOP", "File I/O", "Game Development"],
     link: "https://github.com/Suleman-Arshad/Mafia-and-Civilian-s-Game"
   },
@@ -31,7 +31,7 @@ const projects = [
     id: 4,
     title: "Fantasy Arena Battle Game",
     description: "Built a turn-based RPG simulation featuring a modular OOP architecture. Managed game logic through custom classes for entity stats and combat mechanics with randomized event triggers.",
-    image: "public/fa.png",
+    image: "/public/fa.png",
     tags: ["C++", "OOP", "Console Application", "Game Design"],
     link: "https://github.com/Suleman-Arshad/Fantasy-arena-game"
   },
@@ -39,7 +39,7 @@ const projects = [
     id: 5,
     title: "University Management System",
     description: "Architected a complex system using manually implemented data structures: AVL Trees for room booking, Graphs with Dijkstra's algorithm for pathfinding, and Hash Tables for user authentication.",
-    image: "public/um.png",
+    image: "/public/um.png",
     tags: ["C++", "Data Structures", "AVL Trees", "Graphs", "Hash Tables"],
     link: "https://github.com/Suleman-Arshad/University-Management-System-using-Data-Structures"
   },
@@ -47,7 +47,7 @@ const projects = [
     id: 6,
     title: "QR Code Generator",
     description: "Engineered a data-encoding utility that transforms text and URLs into standardized QR codes. Leveraged PyQRCode and Pillow libraries with adjustable error correction levels and optimized image scaling.",
-    image: "public/qr.png",
+    image: "/public/qr.png",
     tags: ["Python", "PyQRCode", "Pillow", "Data Encoding"],
     link: "https://github.com/Suleman-Arshad/Python-Projects/blob/main/QR_code_Generator.py"
   },
@@ -55,7 +55,7 @@ const projects = [
     id: 7,
     title: "Rain Detector System",
     description: "Engineered an intelligent environmental monitoring system utilizing a rain sensor and microcontroller to detect precipitation levels. Developed responsive logic framework to trigger automated alerts or mechanical actions.",
-    image: "public/rd.png",
+    image: "/public/rd.png",
     tags: ["Arduino/ESP32", "DLD", "Hardware Integration", "IoT"],
     link: "#"
   }
@@ -441,7 +441,7 @@ export default function App() {
               >
                 <div className="absolute -inset-6 bg-gradient-to-r from-indigo-600 to-purple-600 rounded-full opacity-20 blur-3xl"></div>
                 <img 
-                  src="public/lo.png" 
+                  src="/public/lo.png" 
                   alt="Muhammad Suleman"
                   className="relative rounded-full w-64 h-64 md:w-80 md:h-80 object-cover border-4 border-white shadow-2xl"
                 />
