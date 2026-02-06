@@ -63,7 +63,7 @@ const projects = [
 
 // Skills data from resume
 const skills = [
-  { name: "C++", level: 90 },
+  { name: "C++", level: 90 }, 
   { name: "Python", level: 85 },
   { name: "x86 Assembly", level: 85 },
   { name: "C", level: 80 },
